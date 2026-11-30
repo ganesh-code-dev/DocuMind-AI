@@ -1,0 +1,80 @@
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+
+# Python generated files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.py,cover
+
+# Test, coverage, and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+*.env
+.streamlit/secrets.toml
+secrets/
+secrets.*
+credentials/
+credentials.*
+*secret*
+*credential*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private documents and user uploads
+uploads/
+uploaded/
+uploaded_files/
+uploaded_documents/
+uploaded_cvs/
+user_uploads/
+private/
+private_documents/
+documents/
+data/private/
+data/uploads/
+cv/
+cvs/
+resume/
+resumes/
+*.pdf
+*.doc
+*.docx
+*.odt
+*.rtf
+
+# Build outputs and other generated files
+build/
+dist/
+*.egg-info/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db
+
+# Local development helper state
+devsync/
