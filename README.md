@@ -243,3 +243,21 @@ Do not commit uploaded CVs, private documents, personal information, credentials
 ## License
 
 No license file is included yet. Add a license before distributing the project publicly.
+
+## Application Screenshots
+
+### 1. Home Page
+![DocuMind AI Home](screenshots/01-home.png)
+
+### 2. Document Upload
+![Document Upload](screenshots/02-document-upload.png)
+
+### 3. Question and Answer
+![Question Answer](screenshots/03-question-answer.png)
+
+### 4. Source Details
+![Source Details](screenshots/04-source-details.png)
+
+### 5. Insufficient Information
+![Insufficient Information](screenshots/05-no-information.png)
+
